@@ -1,0 +1,201 @@
+{
+  "best_model": "xgboost",
+  "best_model_display_name": "XGBoost",
+  "best_optimal_threshold": 0.25,
+  "test_rows": 20000,
+  "observed_test_ctr": 0.2266,
+  "naive_prior_baseline": {
+    "roc_auc": 0.5,
+    "pr_auc": 0.2266,
+    "log_loss": 0.5351,
+    "accuracy": 0.7734
+  },
+  "models": {
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "roc_auc": 0.7634,
+      "roc_auc_95ci": [
+        0.7549,
+        0.7712
+      ],
+      "pr_auc": 0.509,
+      "log_loss": 0.4525,
+      "log_loss_95ci": [
+        0.4449,
+        0.4615
+      ],
+      "brier_score": 0.1452,
+      "mean_predicted_ctr": 0.2257,
+      "inference_ms_total_test": 448.12,
+      "inference_ms_per_1k": 22.41,
+      "default_threshold_metrics": {
+        "threshold": 0.5,
+        "precision": 0.6183,
+        "recall": 0.2485,
+        "f1": 0.3545,
+        "accuracy": 0.795,
+        "confusion_matrix": [
+          [
+            14773,
+            695
+          ],
+          [
+            3406,
+            1126
+          ]
+        ]
+      },
+      "optimal_threshold_metrics": {
+        "threshold": 0.3,
+        "precision": 0.4691,
+        "recall": 0.5558,
+        "f1": 0.5088,
+        "accuracy": 0.7568,
+        "confusion_matrix": [
+          [
+            12617,
+            2851
+          ],
+          [
+            2013,
+            2519
+          ]
+        ]
+      },
+      "cv_metrics": {
+        "cv_roc_auc_mean": 0.7606,
+        "cv_roc_auc_std": 0.003,
+        "cv_log_loss_mean": 0.4551,
+        "cv_log_loss_std": 0.0022,
+        "cv_time_sec": 24.73,
+        "fit_time_sec": 8.23,
+        "model_size_mb": 1.27,
+        "model_path": "models/logistic_regression.joblib"
+      }
+    },
+    "random_forest": {
+      "display_name": "Random Forest",
+      "roc_auc": 0.7492,
+      "roc_auc_95ci": [
+        0.7397,
+        0.7571
+      ],
+      "pr_auc": 0.4898,
+      "log_loss": 0.4672,
+      "log_loss_95ci": [
+        0.4606,
+        0.475
+      ],
+      "brier_score": 0.1506,
+      "mean_predicted_ctr": 0.2256,
+      "inference_ms_total_test": 605.43,
+      "inference_ms_per_1k": 30.27,
+      "default_threshold_metrics": {
+        "threshold": 0.5,
+        "precision": 0.7159,
+        "recall": 0.0995,
+        "f1": 0.1747,
+        "accuracy": 0.787,
+        "confusion_matrix": [
+          [
+            15289,
+            179
+          ],
+          [
+            4081,
+            451
+          ]
+        ]
+      },
+      "optimal_threshold_metrics": {
+        "threshold": 0.25,
+        "precision": 0.4077,
+        "recall": 0.6328,
+        "f1": 0.4959,
+        "accuracy": 0.7085,
+        "confusion_matrix": [
+          [
+            11302,
+            4166
+          ],
+          [
+            1664,
+            2868
+          ]
+        ]
+      },
+      "cv_metrics": {
+        "cv_roc_auc_mean": 0.7494,
+        "cv_roc_auc_std": 0.0029,
+        "cv_log_loss_mean": 0.4678,
+        "cv_log_loss_std": 0.0015,
+        "cv_time_sec": 43.09,
+        "fit_time_sec": 19.37,
+        "model_size_mb": 6.34,
+        "model_path": "models/random_forest.joblib"
+      }
+    },
+    "xgboost": {
+      "display_name": "XGBoost",
+      "roc_auc": 0.7713,
+      "roc_auc_95ci": [
+        0.7619,
+        0.7795
+      ],
+      "pr_auc": 0.5268,
+      "log_loss": 0.4459,
+      "log_loss_95ci": [
+        0.438,
+        0.455
+      ],
+      "brier_score": 0.1429,
+      "mean_predicted_ctr": 0.2249,
+      "inference_ms_total_test": 639.99,
+      "inference_ms_per_1k": 32.0,
+      "default_threshold_metrics": {
+        "threshold": 0.5,
+        "precision": 0.6527,
+        "recall": 0.2617,
+        "f1": 0.3736,
+        "accuracy": 0.8012,
+        "confusion_matrix": [
+          [
+            14837,
+            631
+          ],
+          [
+            3346,
+            1186
+          ]
+        ]
+      },
+      "optimal_threshold_metrics": {
+        "threshold": 0.25,
+        "precision": 0.4307,
+        "recall": 0.6472,
+        "f1": 0.5172,
+        "accuracy": 0.7262,
+        "confusion_matrix": [
+          [
+            11591,
+            3877
+          ],
+          [
+            1599,
+            2933
+          ]
+        ]
+      },
+      "cv_metrics": {
+        "cv_roc_auc_mean": 0.769,
+        "cv_roc_auc_std": 0.0035,
+        "cv_log_loss_mean": 0.4484,
+        "cv_log_loss_std": 0.0025,
+        "cv_time_sec": 17.44,
+        "fit_time_sec": 6.56,
+        "model_size_mb": 1.56,
+        "model_path": "models/xgboost.joblib"
+      }
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "target_stats": {
+    "n_rows": 99998,
+    "no_clicks": 77336,
+    "clicks": 22662,
+    "ctr_pct": 22.6625,
+    "imbalance_ratio": 3.41
+  },
+  "missing_pct": {
+    "I2": 0.0,
+    "C2": 0.0,
+    "C1": 0.0,
+    "C10": 0.0,
+    "C8": 0.0,
+    "C15": 0.0,
+    "C17": 0.0,
+    "C18": 0.0,
+    "C13": 0.0,
+    "C14": 0.0,
+    "C11": 0.0,
+    "C5": 0.0,
+    "C7": 0.0,
+    "C9": 0.0,
+    "C23": 0.0,
+    "I8": 0.11,
+    "C16": 3.93,
+    "C12": 3.93,
+    "C4": 3.93,
+    "C3": 3.93,
+    "C21": 3.93,
+    "C24": 3.93,
+    "I11": 4.72,
+    "I9": 4.72,
+    "I7": 4.72,
+    "I5": 4.76,
+    "C6": 13.71,
+    "I3": 19.1,
+    "I13": 19.53,
+    "I4": 19.53,
+    "I6": 25.11,
+    "C19": 41.47,
+    "C26": 41.47,
+    "C25": 41.47,
+    "C20": 41.47,
+    "I1": 44.41,
+    "I10": 44.41,
+    "I12": 77.18,
+    "C22": 81.57
+  },
+  "num_spearman_corr_with_click": {
+    "I1": 0.1912,
+    "I2": 0.0181,
+    "I3": -0.1006,
+    "I4": -0.0596,
+    "I5": -0.1957,
+    "I6": -0.2623,
+    "I7": 0.2177,
+    "I8": -0.0601,
+    "I9": -0.0124,
+    "I10": 0.1699,
+    "I11": 0.2176,
+    "I12": 0.0958,
+    "I13": -0.1846
+  },
+  "categorical_ctr_samples": {
+    "C9": [
+      {
+        "category": "a18233ea",
+        "count": 32,
+        "ctr_pct": 3.12
+      },
+      {
+        "category": "7cc72ec2",
+        "count": 11444,
+        "ctr_pct": 11.22
+      },
+      {
+        "category": "a73ee510",
+        "count": 88522,
+        "ctr_pct": 24.15
+      }
+    ],
+    "C20": [
+      {
+        "category": "5840adea",
+        "count": 21516,
+        "ctr_pct": 19.88
+      },
+      {
+        "category": "MISSING",
+        "count": 41470,
+        "ctr_pct": 22.38
+      },
+      {
+        "category": "a458ea53",
+        "count": 18983,
+        "ctr_pct": 23.26
+      },
+      {
+        "category": "b1252a9d",
+        "count": 18029,
+        "ctr_pct": 25.99
+      }
+    ],
+    "C6": [
+      {
+        "category": "13718bbd",
+        "count": 3802,
+        "ctr_pct": 19.41
+      },
+      {
+        "category": "7e0ccccf",
+        "count": 46437,
+        "ctr_pct": 21.33
+      },
+      {
+        "category": "fbad5c96",
+        "count": 19330,
+        "ctr_pct": 22.15
+      },
+      {
+        "category": "3bf701e7",
+        "count": 1728,
+        "ctr_pct": 24.19
+      },
+      {
+        "category": "fe6b92e5",
+        "count": 11495,
+        "ctr_pct": 24.26
+      },
+      {
+        "category": "MISSING",
+        "count": 13708,
+        "ctr_pct": 24.88
+      },
+      {
+        "category": "e3520422",
+        "count": 16,
+        "ctr_pct": 25.0
+      },
+      {
+        "category": "6f6d9be8",
+        "count": 3460,
+        "ctr_pct": 32.17
+      }
+    ],
+    "C17": [
+      {
+        "category": "776ce399",
+        "count": 6418,
+        "ctr_pct": 9.74
+      },
+      {
+        "category": "2005abd1",
+        "count": 4760,
+        "ctr_pct": 10.29
+      },
+      {
+        "category": "1e88c74f",
+        "count": 4559,
+        "ctr_pct": 12.28
+      },
+      {
+        "category": "d4bb7bd8",
+        "count": 12639,
+        "ctr_pct": 15.76
+      },
+      {
+        "category": "07c540c4",
+        "count": 13031,
+        "ctr_pct": 19.88
+      },
+      {
+        "category": "3486227d",
+        "count": 7548,
+        "ctr_pct": 23.03
+      },
+      {
+        "category": "27c07bd6",
+        "count": 4199,
+        "ctr_pct": 24.84
+      },
+      {
+        "category": "e5ba7672",
+        "count": 42705,
+        "ctr_pct": 28.58
+      }
+    ],
+    "C23": [
+      {
+        "category": "be7c41b4",
+        "count": 7079,
+        "ctr_pct": 8.73
+      },
+      {
+        "category": "55dd3565",
+        "count": 3029,
+        "ctr_pct": 17.17
+      },
+      {
+        "category": "3a171ecb",
+        "count": 19944,
+        "ctr_pct": 20.1
+      },
+      {
+        "category": "c7dc6720",
+        "count": 4522,
+        "ctr_pct": 21.69
+      },
+      {
+        "category": "bcdee96c",
+        "count": 6835,
+        "ctr_pct": 23.31
+      },
+      {
+        "category": "32c7478e",
+        "count": 43968,
+        "ctr_pct": 24.56
+      },
+      {
+        "category": "dbb486d7",
+        "count": 1396,
+        "ctr_pct": 25.79
+      },
+      {
+        "category": "423fab69",
+        "count": 11383,
+        "ctr_pct": 30.91
+      }
+    ],
+    "C14": [
+      {
+        "category": "8ceecbc8",
+        "count": 1830,
+        "ctr_pct": 6.61
+      },
+      {
+        "category": "f862f261",
+        "count": 1260,
+        "ctr_pct": 11.43
+      },
+      {
+        "category": "b28479f6",
+        "count": 34576,
+        "ctr_pct": 19.18
+      },
+      {
+        "category": "cfef1c29",
+        "count": 2268,
+        "ctr_pct": 20.28
+      },
+      {
+        "category": "1adce6ef",
+        "count": 15964,
+        "ctr_pct": 22.55
+      },
+      {
+        "category": "07d13a8f",
+        "count": 36314,
+        "ctr_pct": 25.15
+      },
+      {
+        "category": "64c94865",
+        "count": 3553,
+        "ctr_pct": 35.04
+      },
+      {
+        "category": "051219e6",
+        "count": 1717,
+        "ctr_pct": 35.93
+      }
+    ]
+  }
+}

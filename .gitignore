@@ -1,0 +1,27 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Raw data files (downloaded reproducibly via src/inspect_data.py)
+data/*.csv
+data/*.csv.gz
+data/*.txt
+data/*.tar.gz
+
+# Keep best_model.joblib + JSON/CSV metrics for instant Streamlit Cloud deployment;
+# exclude intermediate model checkpoints if desired
+models/*.pkl
+models/logistic_regression.joblib
+models/random_forest.joblib
+models/xgboost.joblib
+
+# OS / IDE files & local personal notes
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+INTERVIEW_QA.md

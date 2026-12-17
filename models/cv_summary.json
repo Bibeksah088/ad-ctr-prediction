@@ -1,0 +1,32 @@
+{
+  "logistic_regression": {
+    "cv_roc_auc_mean": 0.7606,
+    "cv_roc_auc_std": 0.003,
+    "cv_log_loss_mean": 0.4551,
+    "cv_log_loss_std": 0.0022,
+    "cv_time_sec": 24.73,
+    "fit_time_sec": 8.23,
+    "model_size_mb": 1.27,
+    "model_path": "models/logistic_regression.joblib"
+  },
+  "random_forest": {
+    "cv_roc_auc_mean": 0.7494,
+    "cv_roc_auc_std": 0.0029,
+    "cv_log_loss_mean": 0.4678,
+    "cv_log_loss_std": 0.0015,
+    "cv_time_sec": 43.09,
+    "fit_time_sec": 19.37,
+    "model_size_mb": 6.34,
+    "model_path": "models/random_forest.joblib"
+  },
+  "xgboost": {
+    "cv_roc_auc_mean": 0.769,
+    "cv_roc_auc_std": 0.0035,
+    "cv_log_loss_mean": 0.4484,
+    "cv_log_loss_std": 0.0025,
+    "cv_time_sec": 17.44,
+    "fit_time_sec": 6.56,
+    "model_size_mb": 1.56,
+    "model_path": "models/xgboost.joblib"
+  }
+}
