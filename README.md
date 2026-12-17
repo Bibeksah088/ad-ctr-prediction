@@ -12,7 +12,7 @@ An end-to-end, leakage-free Machine Learning system for predicting digital adver
 
 ## 1. Problem Statement & Ad-Tech Relevance
 
-In programmatic digital advertising (such as Supply-Side and Demand-Side Platforms like **PubMatic**), ad auctions evaluate impressions in milliseconds. A core task is estimating the probability $p(\text{click}=1 \mid x) \in [0, 1]$ that a user will click a given ad impression based on contextual, publisher, user-history, and creative features.
+In programmatic digital advertising, Supply-Side Platforms (SSPs) and Demand-Side Platforms (DSPs) evaluate ad impressions in milliseconds during Real-Time Bidding (RTB) auctions. A core task is estimating the probability $p(\text{click}=1 \mid x) \in [0, 1]$ that a user will click a given ad impression based on contextual, publisher, user-history, and creative features.
 
 Why CTR prediction matters directly to revenue and bidding efficiency:
 - **Bid Pricing (Expected eCPM):** $\text{eCPM} \approx \text{pCTR} \times \text{Click Value (CPC)} \times 1000$. Well-calibrated probabilities prevent overbidding on low-intent impressions and underbidding on high-intent impressions.

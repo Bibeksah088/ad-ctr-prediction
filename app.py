@@ -110,7 +110,7 @@ def main() -> None:
         st.subheader("Business Context & Problem Statement")
         st.markdown(
             """
-            In programmatic digital advertising (at ad-tech companies like **PubMatic**), Supply-Side Platforms (SSPs)
+            In programmatic digital advertising, Supply-Side Platforms (SSPs)
             and Demand-Side Platforms (DSPs) evaluate billions of ad impressions per day in Real-Time Bidding (RTB)
             auctions. To decide **whether to bid** and **how much to bid**, bidding engines estimate the expected
             value of an impression:
