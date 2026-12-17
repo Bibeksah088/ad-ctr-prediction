@@ -1,5 +1,9 @@
 # AdCTR — Machine Learning Ad Click-Through Rate (CTR) Prediction
 
+[![Streamlit Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ad-ctr-prediction-3umkkpdytbusktjjpzvsbv.streamlit.app/)
+
+**Live Interactive Demo:** [https://ad-ctr-prediction-3umkkpdytbusktjjpzvsbv.streamlit.app/](https://ad-ctr-prediction-3umkkpdytbusktjjpzvsbv.streamlit.app/)
+
 An end-to-end, leakage-free Machine Learning system for predicting digital advertisement Click-Through Rates (**pCTR**), built with **Scikit-learn**, **XGBoost**, **Pandas**, **Matplotlib/Seaborn**, **Jupyter**, and **Streamlit**.
 
 > **Offline Demo Notice:** This project is an **offline ML modeling and prediction demonstration** trained on a 100,000-row public sample of the Criteo Display Advertising Challenge. It is **not** a real-time production ad-serving or RTB bidding platform.
@@ -143,11 +147,14 @@ streamlit run app.py
 
 ---
 
-## 8. Deploying to Streamlit Community Cloud (Portfolio Showcase)
+## 8. Live Deployment (Streamlit Community Cloud)
 
-This repository is pre-configured for one-click free deployment:
-1. Push this project to a public GitHub repository (`models/best_model.joblib`, `models/*.json`, `models/*.csv`, and `reports/figures/*.png` are tracked by `.gitignore` for instant cold-start loading without needing the raw dataset on the server, while `requirements.txt` contains only cross-platform packages).
-2. Go to [share.streamlit.io](https://share.streamlit.io/), connect your GitHub repo, set **Main file path** to `app.py`, and click **Deploy**.
+- **Live App:** [https://ad-ctr-prediction-3umkkpdytbusktjjpzvsbv.streamlit.app/](https://ad-ctr-prediction-3umkkpdytbusktjjpzvsbv.streamlit.app/)
+
+This repository is configured for instant deployment on Streamlit Community Cloud:
+1. `models/best_model.joblib`, `models/*.json`, `models/*.csv`, and `reports/figures/*.png` are tracked in Git so the app boots immediately without needing the raw dataset on the server.
+2. `requirements.txt` contains only cross-platform Python dependencies.
+3. Connected via [share.streamlit.io](https://share.streamlit.io/) with **Main file path** set to `app.py`.
 
 ---
 
